@@ -1,0 +1,1723 @@
+# GOLDEN SUN: HERDEIROS DA ALQUIMIA
+
+## Sistema de RPG de mesa — Versão 0.1
+
+Um sistema de fantasia elemental sobre Adeptos capazes de manipular a matéria por meio da **Psynergy**, formar vínculos com espíritos chamados **Djinn** e alterar completamente suas capacidades ao reorganizar esses espíritos.
+
+O sistema foi pensado para:
+
+* Campanhas com 3 a 7 jogadores.
+* Combates estratégicos contra chefes.
+* Exploração de ruínas, faróis, cavernas e civilizações antigas.
+* Quebra-cabeças resolvidos com Psynergy.
+* Personagens que podem mudar de função durante o combate.
+* Evolução de armas, invocações e poderes elementais.
+
+---
+
+# 1. OS QUATRO ELEMENTOS
+
+Toda a Alquimia conhecida se manifesta por quatro elementos.
+
+| Elemento    | Domínios                        | Estilo comum                                   |
+| ----------- | ------------------------------- | ---------------------------------------------- |
+| **Venus**   | Terra, plantas, vida, gravidade | Resistência, proteção, cura e força física     |
+| **Mars**    | Fogo, calor, explosões, energia | Dano, agressividade, aprimoramento de ataques  |
+| **Jupiter** | Vento, raio, mente, percepção   | Velocidade, controle, condições e conhecimento |
+| **Mercury** | Água, gelo, cura, purificação   | Recuperação, defesa mística e controle de área |
+
+Cada personagem possui um **Elemento Nativo**, mas pode utilizar Djinn de qualquer elemento.
+
+O elemento nativo concede:
+
+* Poder 2 no elemento.
+* Resistência 2 contra o elemento.
+* Uma Psynergy de exploração básica.
+* Acesso permanente às Psynergies básicas desse elemento.
+
+## Oposição elemental
+
+Esta regra é opcional, mas torna as fraquezas mais importantes:
+
+* Venus se opõe a Jupiter.
+* Mars se opõe a Mercury.
+
+Um personagem sofre –1 de Resistência contra seu elemento oposto.
+
+---
+
+# 2. TESTES
+
+Quando uma ação tiver risco ou consequência, role:
+
+**1d20 + Atributo + Proficiência**, caso seja treinado.
+
+O resultado deve alcançar ou superar a Dificuldade.
+
+| Dificuldade | Valor |
+| ----------- | ----: |
+| Simples     |    10 |
+| Comum       |    13 |
+| Difícil     |    16 |
+| Heroica     |    19 |
+| Lendária    |    22 |
+
+## Vantagem e desvantagem
+
+Com vantagem, role 2d20 e fique com o maior.
+
+Com desvantagem, role 2d20 e fique com o menor.
+
+Vantagens e desvantagens não se acumulam.
+
+---
+
+# 3. ATRIBUTOS
+
+Existem seis atributos.
+
+## Força — FOR
+
+Poder físico, ataques corpo a corpo, levantamento e destruição.
+
+## Vigor — VIG
+
+Resistência, fôlego, saúde e capacidade de suportar ferimentos.
+
+## Agilidade — AGI
+
+Velocidade, coordenação, furtividade, pontaria e iniciativa.
+
+## Intelecto — INT
+
+Conhecimento, investigação, estratégia, engenharia e Alquimia.
+
+## Espírito — ESP
+
+Psynergy, força de vontade, cura e resistência sobrenatural.
+
+## Sorte — SOR
+
+Intuição, resistência a condições, coincidências e destino.
+
+Na criação do personagem, distribua:
+
+**3, 2, 2, 1, 1 e 0.**
+
+Depois, aumente em 1 um atributo associado ao elemento nativo:
+
+* Venus: Força ou Vigor.
+* Mars: Força ou Agilidade.
+* Jupiter: Agilidade ou Espírito.
+* Mercury: Espírito ou Vigor.
+
+Nenhum atributo pode começar acima de 4.
+
+---
+
+# 4. PROFICIÊNCIA
+
+A Proficiência representa treinamento e experiência.
+
+| Nível | Proficiência |
+| ----- | -----------: |
+| 1–4   |           +2 |
+| 5–8   |           +3 |
+| 9–12  |           +4 |
+| 13–16 |           +5 |
+| 17–20 |           +6 |
+
+Um personagem começa treinado em:
+
+* Duas perícias do Antecedente.
+* Duas perícias livres.
+* Um grupo de armas.
+* Testes de resistência contra condições.
+
+## Perícias sugeridas
+
+* Acrobacia
+* Alquimia
+* Atletismo
+* Conhecimento
+* Diplomacia
+* Enganação
+* Furtividade
+* Intimidação
+* Investigação
+* Ladinagem
+* Medicina
+* Percepção
+* Pilotagem
+* Sobrevivência
+
+---
+
+# 5. ESTATÍSTICAS DE COMBATE
+
+## Pontos de Vida
+
+**PV = 14 + quatro vezes o Vigor + quatro por nível após o primeiro.**
+
+Exemplo: um personagem de nível 1 com Vigor 2 possui 22 PV.
+
+## Pontos de Psynergy
+
+**PP = 8 + três vezes o Espírito + dois por nível após o primeiro.**
+
+Exemplo: um personagem de nível 1 com Espírito 3 possui 17 PP.
+
+## Defesa Física
+
+**DF = 10 + Agilidade + Armadura.**
+
+## Resistência Mística
+
+**RM = 10 + Espírito + proteção mística.**
+
+## Iniciativa
+
+**1d20 + Agilidade.**
+
+## Deslocamento
+
+O deslocamento básico é de 6 metros.
+
+---
+
+# 6. CRIAÇÃO DE PERSONAGEM
+
+A criação segue sete etapas:
+
+1. Escolha o conceito.
+2. Escolha o Elemento Nativo.
+3. Distribua os atributos.
+4. Escolha um Antecedente.
+5. Escolha as perícias.
+6. Escolha uma arma.
+7. Escolha seu primeiro Djinn.
+
+## Antecedentes
+
+### Guerreiro
+
+Treinamento militar ou marcial.
+
+* Perícias: Atletismo e Intimidação.
+* Equipamento: arma marcial, armadura média.
+* Benefício: uma vez por combate, reduza em 1d6 o dano físico recebido.
+
+### Estudioso
+
+Pesquisador de civilizações e fenômenos alquímicos.
+
+* Perícias: Alquimia e Conhecimento.
+* Equipamento: cajado, registros e ferramentas.
+* Benefício: vantagem para identificar Psynergy, artefatos e ruínas.
+
+### Nômade
+
+Viajante acostumado a regiões perigosas.
+
+* Perícias: Sobrevivência e Percepção.
+* Equipamento: arma leve, kit de viagem.
+* Benefício: o grupo não pode ser surpreendido durante viagens enquanto você estiver consciente.
+
+### Marinheiro
+
+Explorador de mares, rios e embarcações.
+
+* Perícias: Atletismo e Pilotagem.
+* Equipamento: lança, espada ou machado.
+* Benefício: vantagem em ações realizadas em navios ou terrenos aquáticos.
+
+### Místico
+
+Treinado por um santuário ou tradição de Adeptos.
+
+* Perícias: Alquimia e Medicina.
+* Equipamento: cajado, roupas místicas.
+* Benefício: comece com 3 PP adicionais.
+
+### Caçador
+
+Especialista em monstros e criaturas elementais.
+
+* Perícias: Sobrevivência e Furtividade.
+* Equipamento: arco ou lança.
+* Benefício: após estudar uma criatura por uma rodada, descubra uma resistência ou vulnerabilidade.
+
+### Artesão
+
+Ferreiro, alquimista, inventor ou comerciante.
+
+* Perícias: Investigação e uma perícia apropriada ao ofício.
+* Equipamento: ferramentas, arma simples.
+* Benefício: pode reparar equipamentos e fabricar consumíveis durante descansos.
+
+### Nobre
+
+Membro de uma família importante ou representante de uma cidade.
+
+* Perícias: Diplomacia e Conhecimento.
+* Equipamento: arma refinada, roupas formais.
+* Benefício: vantagem na primeira interação com autoridades ou organizações estabelecidas.
+
+---
+
+# 7. COMBATE
+
+Cada rodada representa aproximadamente seis segundos.
+
+Em seu turno, o personagem possui:
+
+* Um movimento.
+* Uma ação.
+* Uma ação menor.
+* Uma reação por rodada.
+
+## Ações principais
+
+### Atacar
+
+Faça um teste:
+
+**1d20 + Proficiência + Força**
+
+Contra a Defesa Física do alvo.
+
+Armas de precisão podem utilizar Agilidade.
+
+### Usar Psynergy
+
+Pague o custo em PP e faça um ataque de Psynergy ou obrigue os alvos a realizar um teste de resistência.
+
+### Libertar um Djinn
+
+Ative o poder de um Djinn em estado Set. Depois disso, ele entra em Standby.
+
+### Invocar
+
+Consuma Djinn que estejam em Standby para realizar uma Summon Sequence.
+
+### Recolocar um Djinn
+
+Transforme um Djinn em Standby novamente em Set. Isso consome sua ação.
+
+### Usar item
+
+Consuma um item carregado pelo personagem.
+
+### Defender
+
+Até o começo de seu próximo turno:
+
+* Receba +2 em DF e RM.
+* Reduza o primeiro dano sofrido em uma quantidade igual ao seu Vigor.
+* Recupere 1 PP.
+
+### Analisar
+
+Faça um teste de Intelecto com Alquimia, Investigação ou Conhecimento.
+
+Em caso de sucesso, descubra uma característica do inimigo:
+
+* Maior atributo.
+* Menor defesa.
+* Resistência elemental.
+* Vulnerabilidade.
+* Poder especial ainda não utilizado.
+
+---
+
+# 8. MODO CLÁSSICO DE COMANDOS
+
+Para aproximar o combate do formato dos jogos, o grupo pode utilizar o Modo Clássico.
+
+No início da rodada:
+
+1. Todos os jogadores declaram suas ações.
+2. O mestre escolhe secretamente as ações dos inimigos.
+3. Todas as ações são resolvidas em ordem de Agilidade.
+
+Caso um alvo seja derrotado antes da ação acontecer, o personagem pode redirecionar o ataque para outro alvo próximo.
+
+O Modo Clássico torna previsão, velocidade e leitura dos inimigos mais importantes, mas exige mais organização.
+
+---
+
+# 9. ATAQUES E DANO
+
+## Ataques físicos
+
+Ao acertar, cause:
+
+**Dado da arma + Força.**
+
+## Ataques elementais
+
+O modificador elemental é:
+
+**Poder do atacante – Resistência do alvo.**
+
+Esse modificador é aplicado ao dano depois da rolagem, entre –3 e +5.
+
+## Acertos críticos
+
+Um 20 natural é um acerto crítico.
+
+Role duas vezes os dados básicos da arma ou da Psynergy. Modificadores fixos não são duplicados.
+
+---
+
+# 10. ARMAS
+
+| Arma         | Dano | Propriedades              |
+| ------------ | ---: | ------------------------- |
+| Espada curta |  1d6 | Precisão                  |
+| Espada longa |  1d8 | Versátil                  |
+| Espadão      | 1d10 | Pesada                    |
+| Machado      | 1d10 | Pesado                    |
+| Maça         |  1d8 | +1 contra armadura pesada |
+| Lança        |  1d8 | Alcance                   |
+| Arco         |  1d8 | Distância                 |
+| Cajado       |  1d6 | +1 PP máximo              |
+| Manoplas     |  1d6 | Ataques desarmados        |
+| Adaga        |  1d4 | Precisão, ocultável       |
+
+Armas de precisão podem utilizar Agilidade no ataque e no dano.
+
+---
+
+# 11. UNLEASH DE ARMAS
+
+Armas especiais possuem técnicas chamadas **Unleashes**. Nos jogos, essas técnicas podem ocorrer durante ataques normais, enquanto *Dark Dawn* relaciona seus diferentes Unleashes ao domínio adquirido pelo uso da arma.
+
+## Ativação
+
+Uma arma comum realiza um Unleash com um 20 natural.
+
+Uma arma artefato realiza um Unleash com 19 ou 20 natural.
+
+Cada ataque que acerta sem ativar um Unleash concede 1 ponto de **Ressonância**, até o máximo de 2.
+
+Cada ponto de Ressonância aumenta em 1 a margem de Unleash:
+
+* Sem Ressonância: 19–20.
+* Uma Ressonância: 18–20.
+* Duas Ressonâncias: 17–20.
+
+Ao realizar um Unleash, toda a Ressonância é perdida.
+
+## Domínio da arma
+
+Sempre que terminar um combate relevante tendo acertado pelo menos um ataque com a arma, marque 1 ponto de Domínio.
+
+| Domínio | Benefício               |
+| ------- | ----------------------- |
+| 1       | Desbloqueia Unleash I   |
+| 3       | Desbloqueia Unleash II  |
+| 6       | Desbloqueia Unleash III |
+
+## Potência dos Unleashes
+
+### Unleash I
+
+Adicione um dado da arma ao dano e um efeito menor.
+
+### Unleash II
+
+Adicione dois dados da arma e provoque uma condição ou alteração elemental.
+
+### Unleash III
+
+Adicione três dados da arma e um efeito poderoso.
+
+## Exemplo: Lâmina Solar
+
+### Corte Crescente — Unleash I
+
+Causa um dado adicional de dano Venus.
+
+### Espada de Gaia — Unleash II
+
+Causa dois dados adicionais de dano Venus e derruba o alvo.
+
+### Megiddo — Unleash III
+
+Causa três dados adicionais de dano Venus. Todos os inimigos próximos ao alvo sofrem um dado da arma em dano.
+
+---
+
+# 12. DJINN
+
+Djinn são espíritos elementais que se vinculam aos Adeptos.
+
+Cada Djinn possui:
+
+* Nome.
+* Elemento.
+* Bônus enquanto estiver Set.
+* Poder de Libertação.
+* Personalidade.
+* Estado atual.
+
+## Estados dos Djinn
+
+### Set
+
+O Djinn está vinculado e ativo.
+
+Enquanto Set:
+
+* Concede seu bônus passivo.
+* Aumenta em 1 o Poder de seu elemento.
+* Conta para determinar a classe.
+* Pode ser Libertado.
+
+### Standby
+
+O Djinn está preparado para uma invocação.
+
+Enquanto em Standby:
+
+* Não concede bônus passivo.
+* Não conta para a classe.
+* Pode ser utilizado em uma Summon Sequence.
+* Pode retornar a Set utilizando uma ação.
+
+### Recovery
+
+O Djinn foi consumido por uma invocação.
+
+Enquanto em Recovery:
+
+* Não concede bônus.
+* Não pode ser Libertado.
+* Não pode ser utilizado em outra invocação.
+
+Ao final do turno de cada personagem, o primeiro Djinn de sua fila de Recovery retorna automaticamente a Set.
+
+Assim, se três Djinn pertencentes ao mesmo personagem forem usados em uma invocação, eles precisarão de três turnos para retornar. Caso pertençam a três personagens diferentes, todos poderão retornar ao final dos respectivos turnos.
+
+Esse ciclo de Set, Standby e Recovery constitui o principal recurso estratégico do sistema.
+
+## Limite de Djinn
+
+| Nível | Djinn vinculados |
+| ----- | ---------------: |
+| 1–2   |                1 |
+| 3–4   |                2 |
+| 5–6   |                3 |
+| 7–8   |                4 |
+| 9–11  |                5 |
+| 12–14 |                6 |
+| 15–20 |                7 |
+
+Djinn podem ser trocados entre personagens durante um descanso curto.
+
+---
+
+# 13. ESCALA DOS PODERES DE DJINN
+
+Quando um Djinn causa dano, cura ou concede uma barreira, utilize a Potência de Djinn.
+
+| Nível do Adepto | Potência |
+| --------------- | -------: |
+| 1–4             |      2d6 |
+| 5–8             |      3d6 |
+| 9–12            |      4d6 |
+| 13–16           |      5d6 |
+| 17–20           |      6d6 |
+
+O efeito também recebe Espírito ou Força, conforme sua natureza.
+
+---
+
+# 14. DJINN INICIAIS
+
+## Venus
+
+### Flint
+
+**Set:** +1 no dano do primeiro ataque físico de cada combate.
+
+**Libertar:** ataque corpo a corpo que causa a Potência de Djinn adicional e empurra o alvo 3 metros.
+
+### Granite
+
+**Set:** +2 PV máximos por nível de Classe.
+
+**Libertar — Reação:** quando o grupo sofrer dano, reduza o dano recebido por todos os aliados próximos em uma Potência de Djinn.
+
+### Quartz
+
+**Set:** +1 em testes para resistir à morte.
+
+**Libertar:** um aliado Caído retorna com uma quantidade de PV igual à Potência de Djinn.
+
+### Sap
+
+**Set:** +1 em Resistência contra Venus.
+
+**Libertar:** cause dano Venus igual à Potência de Djinn e recupere metade do dano causado.
+
+## Mars
+
+### Forge
+
+**Set:** +1 em testes de Força.
+
+**Libertar:** todos os aliados recebem +2 no dano físico até o início de seu próximo turno.
+
+### Fever
+
+**Set:** +1 em Poder Mars.
+
+**Libertar:** cause dano Mars igual à Potência de Djinn. O alvo fica em Chamas.
+
+### Corona
+
+**Set:** +1 em Defesa Física.
+
+**Libertar:** aliados próximos recebem +2 em DF por uma rodada.
+
+### Flash
+
+**Set:** +1 em testes contra efeitos que reduzam PV a zero imediatamente.
+
+**Libertar — Reação:** reduza pela metade todo o dano sofrido pelo grupo até o início do próximo turno do usuário.
+
+## Jupiter
+
+### Gust
+
+**Set:** +1 em ataques à distância.
+
+**Libertar:** realize dois ataques. Cada acerto causa metade da Potência de Djinn em dano Jupiter.
+
+### Breeze
+
+**Set:** +1 em Resistência Mística.
+
+**Libertar:** aliados próximos recebem +2 em RM durante uma rodada.
+
+### Zephyr
+
+**Set:** +2 na Iniciativa.
+
+**Libertar:** todos os aliados podem se deslocar 3 metros imediatamente e recebem vantagem em Agilidade por uma rodada.
+
+### Smog
+
+**Set:** vantagem contra Ilusão.
+
+**Libertar:** cause dano Jupiter igual à Potência de Djinn e imponha Ilusão.
+
+## Mercury
+
+### Fizz
+
+**Set:** +1 em testes de Medicina.
+
+**Libertar:** cure um aliado em uma quantidade igual à Potência de Djinn + Espírito.
+
+### Sleet
+
+**Set:** +1 em ataques de Psynergy de gelo.
+
+**Libertar:** cause dano Mercury igual à Potência de Djinn e reduza a DF do alvo em 2.
+
+### Mist
+
+**Set:** vantagem contra Sono.
+
+**Libertar:** o alvo realiza uma resistência de Sorte. Em caso de falha, adormece.
+
+### Spritz
+
+**Set:** +1 PP máximo por nível de Classe.
+
+**Libertar:** todos os aliados próximos recuperam metade da Potência de Djinn + Espírito.
+
+---
+
+# 15. SISTEMA DE CLASSES
+
+A classe não é escolhida permanentemente. Ela é determinada pelos elementos dos Djinn atualmente em estado Set.
+
+Se nenhum Djinn estiver Set, o personagem utiliza sua Classe Pura nativa.
+
+## Nível da Classe
+
+| Djinn atualmente Set | Nível de Classe | Dado de Classe |
+| -------------------- | --------------- | -------------: |
+| 0–1                  | Iniciado        |            1d4 |
+| 2–3                  | Adepto          |            1d6 |
+| 4–5                  | Mestre          |            1d8 |
+| 6–7                  | Ascendente      |           1d10 |
+
+Uma vez por turno, o Dado de Classe pode ser utilizado conforme a função da classe.
+
+## Classes puras
+
+### Venus — Guardião da Gaia
+
+Adicione o Dado de Classe:
+
+* À redução de um dano.
+* A uma cura Venus.
+* A um teste para resistir a empurrões, quedas ou imobilização.
+
+**Maestria:** com quatro Djinn Set, você pode usar sua reação para receber metade do dano que atingiria um aliado próximo.
+
+### Mars — General
+
+Adicione o Dado de Classe:
+
+* Ao dano de um ataque físico.
+* Ao dano de uma Psynergy Mars.
+* A um teste de Força.
+
+**Maestria:** uma vez por combate, depois de derrotar um inimigo ou conseguir um crítico, realize imediatamente um ataque básico.
+
+### Jupiter — Oráculo
+
+Adicione o Dado de Classe:
+
+* À Iniciativa.
+* A um ataque Jupiter.
+* A um teste de Agilidade ou percepção sobrenatural.
+
+**Maestria:** uma vez por combate, utilize uma Psynergy de Grau I como ação menor.
+
+### Mercury — Hierofante
+
+Adicione o Dado de Classe:
+
+* A uma cura.
+* À Resistência Mística.
+* A um teste para remover uma condição.
+
+**Maestria:** quando uma cura ultrapassar os PV máximos do alvo, o excedente se transforma em PV temporários.
+
+## Classes duplas
+
+### Venus + Mars — Caos Lorde
+
+Combatente físico resistente.
+
+Adicione o Dado de Classe ao dano corpo a corpo ou a uma resistência de Vigor.
+
+**Maestria:** seus ataques ignoram 2 pontos de Armadura ou Resistência.
+
+### Venus + Jupiter — Ranger
+
+Especialista em perseguição, pontaria e terreno.
+
+Adicione o Dado de Classe a ataques à distância, Furtividade ou Agilidade.
+
+**Maestria:** escolha um inimigo como Presa. Você e seus Djinn causam +1d6 de dano contra ele uma vez por rodada.
+
+### Venus + Mercury — Paladino
+
+Protetor capaz de lutar e curar.
+
+Adicione o Dado de Classe a uma defesa, barreira ou cura individual.
+
+**Maestria:** ao curar um aliado, você também pode remover uma condição menor.
+
+### Mars + Jupiter — Samurai
+
+Combatente rápido especializado em Unleashes.
+
+Adicione o Dado de Classe à Iniciativa ou ao dano de um Unleash.
+
+**Maestria:** aumente permanentemente em 1 a margem de Unleash de suas armas.
+
+### Mars + Mercury — Almirante
+
+Líder equilibrado entre ataque e suporte.
+
+Adicione o Dado de Classe a um aprimoramento ou ao ataque de um aliado.
+
+**Maestria:** uma vez por rodada, quando usar uma Psynergy de aprimoramento, um aliado afetado pode se deslocar 3 metros.
+
+### Jupiter + Mercury — Sábio
+
+Poderoso usuário de Psynergy.
+
+Adicione o Dado de Classe ao dano ou cura de uma Psynergy.
+
+**Maestria:** a primeira Psynergy utilizada em cada combate custa 3 PP a menos.
+
+## Classes triplas
+
+### Venus + Mars + Jupiter — Avatar da Ruína
+
+Combatente extremamente agressivo.
+
+Adicione o Dado de Classe a dano físico, dano elemental ou empurrões.
+
+Depois disso, perca 1 PP.
+
+**Maestria:** uma vez por combate, transforme todos os dados de um ataque físico em dano máximo. Depois, dois Djinn Set escolhidos pelo mestre entram em Standby.
+
+### Venus + Mars + Mercury — Cavaleiro Dragão
+
+Defensor ofensivo capaz de recuperar a própria vida.
+
+Adicione o Dado de Classe à Defesa ou ao dano corpo a corpo.
+
+**Maestria:** uma vez por rodada, ao acertar um ataque, recupere PV iguais à metade do Dado de Classe.
+
+### Venus + Jupiter + Mercury — Druida
+
+Controlador de terreno e curandeiro.
+
+Adicione o Dado de Classe a Psynergies de área, cura ou controle.
+
+**Maestria:** áreas criadas por sua Psynergy permanecem por uma rodada adicional.
+
+### Mars + Jupiter + Mercury — Asceta
+
+Adeptos rápidos que combinam ataques e Psynergy.
+
+Adicione o Dado de Classe a Agilidade, Psynergy ou ataques desarmados.
+
+**Maestria:** uma vez por combate, depois de utilizar uma Psynergy, realize um ataque básico como ação menor.
+
+## Classe de quatro elementos — Omniadepto
+
+Quando possuir pelo menos um Djinn Set de cada elemento, você se torna um Omniadepto.
+
+Seu Dado de Classe é reduzido em uma categoria, mas pode ser aplicado a qualquer ação permitida pelas outras classes.
+
+**Maestria:** uma vez por combate, utilize duas Psynergies de Grau II ou inferior com uma única ação, pagando os dois custos normalmente.
+
+---
+
+# 16. PSYNERGY
+
+Psynergy é a manipulação da Alquimia por meio da mente e do espírito.
+
+Cada Psynergy possui:
+
+* Elemento.
+* Grau.
+* Custo em PP.
+* Alcance.
+* Alvo.
+* Defesa ou resistência.
+* Efeito em combate.
+* Possível uso em exploração.
+
+## Graus
+
+| Grau | Nível necessário | Custo comum |
+| ---- | ---------------: | ----------: |
+| I    |                1 |        2 PP |
+| II   |                4 |        4 PP |
+| III  |                8 |        7 PP |
+| IV   |               13 |       11 PP |
+| V    |               18 |       16 PP |
+
+## Ataque de Psynergy
+
+**1d20 + Proficiência + Espírito contra RM.**
+
+Psynergies que criem projéteis físicos podem atacar a DF.
+
+## Psynergies de área
+
+Os alvos fazem:
+
+**1d20 + Agilidade ou Vigor + Proficiência**
+
+Contra:
+
+**10 + Proficiência do Adepto + Espírito.**
+
+Em caso de sucesso, recebem metade do dano e evitam condições.
+
+## Potência por Grau
+
+| Grau | Alvo único | Área | Cura |
+| ---- | ---------: | ---: | ---: |
+| I    |        2d6 |  1d6 |  2d6 |
+| II   |        4d6 |  3d6 |  4d6 |
+| III  |        6d6 |  5d6 |  6d6 |
+| IV   |        8d6 |  7d6 |  8d6 |
+| V    |       11d6 |  9d6 | 10d6 |
+
+Adicione Espírito e o modificador elemental apenas uma vez.
+
+---
+
+# 17. FAMÍLIAS DE PSYNERGY
+
+## Venus
+
+### Tremor
+
+Ataques de área que podem derrubar ou desestabilizar.
+
+* Tremor
+* Terremoto
+* Grand Gaia
+* Cataclismo
+
+### Lâmina
+
+Cria armas gigantescas de energia Venus.
+
+* Ragnarok
+* Cutting Edge
+* Odyssey
+* Excalibur de Gaia
+
+### Flora
+
+Controla plantas, raízes e crescimento.
+
+* Growth
+* Crescimento Selvagem
+* Floresta Hostil
+* Prisão de Gaia
+
+### Vitalidade
+
+Cura, estabilização e restauração da vida.
+
+* Cure
+* Cure Well
+* Potent Cure
+* Revive
+
+## Mars
+
+### Chama
+
+Dano de fogo e áreas incendiadas.
+
+* Flare
+* Fireball
+* Volcano
+* Inferno
+
+### Mergulho
+
+Ataques físicos envolvidos em fogo.
+
+* Heat Wave
+* Planet Diver
+* Liquefier
+* Pyroclasm
+
+### Forja
+
+Aumenta Ataque, dano e capacidade ofensiva.
+
+* Forge
+* Impact
+* High Impact
+* Might of Mars
+
+### Explosão
+
+Rompe barreiras, mecanismos e estruturas.
+
+* Blast
+* Burst
+* Detonation
+* Supernova
+
+## Jupiter
+
+### Vendaval
+
+Dano em área, empurrões e movimento.
+
+* Whirlwind
+* Tornado
+* Tempest
+* Hurricane
+
+### Plasma
+
+Dano de raio e ataques encadeados.
+
+* Bolt
+* Plasma
+* Spark Plasma
+* Thunderhead
+
+### Mente
+
+Sono, Ilusão, silêncio e paralisia.
+
+* Sleep
+* Delude
+* Bind
+* Stun
+
+### Percepção
+
+Manipula sentidos e distâncias.
+
+* Reveal
+* Mind Read
+* Cloak
+* Teleport
+
+## Mercury
+
+### Gelo
+
+Dano e redução de movimento.
+
+* Frost
+* Ice Horn
+* Freeze Prism
+* Diamond Dust
+
+### Maré
+
+Água, pressão e ataques em área.
+
+* Douse
+* Aqua
+* Tidal Wave
+* Glacier
+
+### Desejo
+
+Cura individual ou coletiva.
+
+* Ply
+* Wish
+* Wish Well
+* Pure Wish
+
+### Restauração
+
+Remove venenos, maldições e alterações.
+
+* Cure Poison
+* Restore
+* Break
+* Purify
+
+---
+
+# 18. PSYNERGY DE EXPLORAÇÃO
+
+A exploração deve ser construída ao redor da Psynergy, não apenas de testes de perícia.
+
+## Regra de uso
+
+Fora de perigo imediato, Psynergies básicas de exploração não gastam PP.
+
+Durante perseguições, armadilhas, combates ou desafios com limite de tempo, elas consomem normalmente entre 1 e 3 PP.
+
+## Psynergies de campo
+
+### Move — Venus
+
+Move objetos pesados à distância.
+
+### Growth — Venus
+
+Faz plantas crescerem, criando cipós, pontes ou caminhos.
+
+### Lift — Venus
+
+Ergue grandes pedras ou estruturas.
+
+### Sand — Venus
+
+Permite atravessar areia, frestas e determinadas barreiras.
+
+### Blaze — Mars
+
+Espalha fogo por trilhas, mecanismos e materiais inflamáveis.
+
+### Burst — Mars
+
+Destrói paredes rachadas e ativa mecanismos por pressão.
+
+### Parch — Mars
+
+Remove água de recipientes ou pequenas áreas.
+
+### Whirlwind — Jupiter
+
+Move hélices, folhas, névoa e objetos leves.
+
+### Reveal — Jupiter
+
+Expõe caminhos, inscrições e objetos escondidos.
+
+### Mind Read — Jupiter
+
+Percebe pensamentos superficiais.
+
+### Teleport — Jupiter
+
+Ativa círculos e estruturas antigas de teletransporte.
+
+### Frost — Mercury
+
+Congela água e cria pilares de gelo.
+
+### Douse — Mercury
+
+Produz água e alimenta mecanismos hidráulicos.
+
+### Ply — Mercury
+
+Interage com estruturas ritualísticas e mecanismos sonoros.
+
+## Etiquetas ambientais
+
+O mestre pode marcar objetos com etiquetas:
+
+* Movível.
+* Inflamável.
+* Congelável.
+* Vegetal.
+* Condutivo.
+* Oculto.
+* Teleportável.
+* Destrutível.
+* Hidráulico.
+
+Usar a Psynergy correta concede sucesso automático ou vantagem.
+
+---
+
+# 19. INVOCAÇÕES
+
+Qualquer personagem pode utilizar os Djinn em Standby de todo o grupo para realizar uma invocação.
+
+O jogador precisa da autorização dos donos dos Djinn utilizados.
+
+Após a invocação:
+
+* Todos os Djinn consumidos entram em Recovery.
+* O invocador recebe Poder adicional nos elementos usados.
+* O bônus dura até o fim do combate.
+* O Poder elemental não pode ultrapassar 8.
+
+As invocações dos jogos consomem Djinn em Standby e aumentam temporariamente o Poder Elemental do personagem que as realiza.
+
+## Invocação elemental
+
+Para uma invocação com N Djinn do mesmo elemento:
+
+**Dano = duas vezes N dados de oito + Espírito + N vezes a Proficiência.**
+
+Todos os inimigos na área realizam resistência de Agilidade. Sucesso reduz o dano à metade.
+
+| Djinn usados | Dados | Escala              |
+| ------------ | ----: | ------------------- |
+| 1            |   2d8 | Espírito elemental  |
+| 2            |   4d8 | Entidade menor      |
+| 3            |   6d8 | Entidade maior      |
+| 4            |   8d8 | Divindade elemental |
+
+O invocador recebe +N de Poder no elemento utilizado.
+
+## Invocações básicas
+
+### Venus — 1 Venus
+
+Dano Venus em uma área pequena.
+
+### Ramses — 2 Venus
+
+Dano Venus e empurra os inimigos.
+
+### Cybele — 3 Venus
+
+Dano Venus e cria terreno difícil.
+
+### Judgment — 4 Venus
+
+Dano Venus massivo. Alvos que falharem ficam Caídos.
+
+### Mars — 1 Mars
+
+Dano Mars e pode incendiar um alvo.
+
+### Kirin — 2 Mars
+
+Dano Mars e deixa uma área em chamas.
+
+### Tiamat — 3 Mars
+
+Dano Mars e reduz a Resistência Mars.
+
+### Meteor — 4 Mars
+
+Dano Mars massivo em uma grande área.
+
+### Jupiter — 1 Jupiter
+
+Dano Jupiter e desloca os alvos.
+
+### Atalanta — 2 Jupiter
+
+Dano Jupiter e aumenta a Agilidade dos aliados.
+
+### Procne — 3 Jupiter
+
+Dano Jupiter e pode impor Ilusão.
+
+### Thor — 4 Jupiter
+
+Dano Jupiter massivo e pode Atordoar.
+
+### Mercury — 1 Mercury
+
+Dano Mercury e reduz o deslocamento.
+
+### Nereid — 2 Mercury
+
+Dano Mercury e recupera alguns PV do grupo.
+
+### Neptune — 3 Mercury
+
+Dano Mercury e aumenta a Resistência dos aliados.
+
+### Boreas — 4 Mercury
+
+Dano Mercury massivo e congela a área.
+
+## Limite recomendado
+
+Para evitar que toda rodada seja dominada por animações e cálculos, apenas uma Summon Sequence pode ser utilizada pelo grupo a cada rodada.
+
+No Modo Clássico, esse limite pode ser removido.
+
+---
+
+# 20. INVOCAÇÕES COMBINADAS
+
+Invocações combinadas precisam ser descobertas por meio de **Tábuas de Invocação**, normalmente encontradas em ruínas e masmorras.
+
+O dano de uma invocação combinada é:
+
+**Duas vezes o total de Djinn, mais dois dados de oito + Espírito + total de Djinn vezes Proficiência.**
+
+## Zagan
+
+**Custo:** 1 Venus e 1 Mars.
+
+Dano Venus e Mars. O invocador recupera metade do dano causado a um alvo.
+
+## Flora
+
+**Custo:** 1 Venus e 2 Jupiter.
+
+Dano Venus e Jupiter. Todos os inimigos atingidos ficam presos por raízes.
+
+## Megaera
+
+**Custo:** 1 Mars e 1 Jupiter.
+
+Dano Mars e Jupiter. Todos os aliados recebem +2 no dano durante uma rodada.
+
+## Moloch
+
+**Custo:** 1 Jupiter e 2 Mercury.
+
+Dano Jupiter e Mercury. Os inimigos sofrem –2 em Agilidade durante duas rodadas.
+
+## Ulysses
+
+**Custo:** 2 Mars, 2 Jupiter e 1 Mercury.
+
+Dano massivo contra um alvo. Em uma falha de Sorte, o alvo também fica Atordoado.
+
+## Catastrophe
+
+**Custo:** 3 Jupiter e 2 Mars.
+
+Cria um fenômeno destrutivo sobre uma grande área. Além do dano, todas as criaturas voadoras são derrubadas.
+
+## Charon
+
+**Custo:** 3 Venus e 5 Jupiter.
+
+Invocação lendária. Inimigos comuns que falharem em uma resistência de Sorte são derrotados imediatamente. Chefes sofrem dano adicional no lugar desse efeito.
+
+## Iris
+
+**Custo:** 4 Mars e 9 Mercury.
+
+Invocação suprema.
+
+* Causa dano extremo a todos os inimigos.
+* Revive todos os aliados.
+* Restaura metade dos PV e PP do grupo.
+* Pode ser utilizada apenas uma vez por aventura.
+
+---
+
+# 21. PODER E RESISTÊNCIA ELEMENTAL
+
+Cada personagem possui quatro valores de Poder e quatro valores de Resistência.
+
+## Poder
+
+* Elemento nativo: 2.
+* Elementos não nativos: 0.
+* Cada Djinn Set: +1 no elemento.
+* Classe que contenha o elemento: +1.
+* Invocações: bônus temporário.
+* Equipamentos: conforme o item.
+
+Máximo normal: 8.
+
+## Resistência
+
+* Elemento nativo: 2.
+* Armaduras e acessórios: +1 ou +2.
+* Djinn específicos: conforme o poder.
+* Psynergy defensiva: bônus temporário.
+
+Máximo normal: 6.
+
+---
+
+# 22. CONDIÇÕES
+
+## Chamas
+
+Sofra 1d6 de dano Mars ao final do turno. Uma ação pode apagar as chamas.
+
+## Veneno
+
+Sofra 1d6 de dano Venus ao final do turno.
+
+## Veneno Mortal
+
+Sofra 2d6 de dano Venus ao final do turno.
+
+## Sono
+
+Não pode agir. O personagem acorda ao sofrer dano ou passar em uma resistência de Sorte.
+
+## Atordoado
+
+Perde a ação principal do próximo turno.
+
+## Ilusão
+
+Desvantagem em ataques e testes de Percepção.
+
+## Selo
+
+Não pode utilizar Psynergy.
+
+## Assombrado
+
+Sempre que causar dano direto, sofra um quarto desse dano.
+
+## Maldição Mortal
+
+Coloque três marcadores sobre o personagem.
+
+Ao final de cada turno, remova um marcador. Quando o último for removido, o personagem cai imediatamente a 0 PV.
+
+Restore, Break ou efeitos equivalentes removem a maldição.
+
+## Imobilizado
+
+Deslocamento zero, mas ainda pode agir.
+
+## Caído
+
+Ataques corpo a corpo contra o personagem possuem vantagem. Levantar consome metade do movimento.
+
+---
+
+# 23. APRIMORAMENTOS E REDUÇÕES
+
+Ataque, Defesa, Agilidade e Resistência podem receber bônus ou penalidades temporárias.
+
+Cada estágio representa +2 ou –2.
+
+O limite é de dois estágios:
+
+* Máximo: +4.
+* Mínimo: –4.
+
+Usar novamente a mesma Psynergy aumenta o estágio ou renova sua duração.
+
+A Psynergy **Break** remove todos os aprimoramentos de um alvo.
+
+---
+
+# 24. QUEDA E MORTE
+
+Ao chegar a 0 PV, o personagem fica Caído e inconsciente.
+
+No início de cada turno, faça uma resistência de Sorte, Dificuldade 10.
+
+* Sucesso: marque uma Estabilidade.
+* Falha: marque um Perigo.
+* Três Estabilidades: o personagem fica estável.
+* Três Perigos: o personagem morre.
+* Sofrer dano enquanto Caído causa um Perigo.
+* Receber cura remove todos os marcadores e permite agir normalmente.
+
+Revive, Quartz e Water of Life podem trazer personagens de volta.
+
+---
+
+# 25. DESCANSO E RECUPERAÇÃO
+
+## Recuperação durante viagens
+
+Após cada cena de exploração ou dez minutos de viagem tranquila, cada personagem recupera 1 PP.
+
+Isso representa a recuperação gradual de Psynergy durante o deslocamento.
+
+## Descanso curto
+
+Dura dez minutos.
+
+* Todos os Djinn retornam a Set.
+* O personagem recupera PP iguais ao nível + Espírito.
+* Pode usar itens ou Psynergy de cura.
+* Djinn podem ser redistribuídos.
+
+## Descanso longo
+
+Dura aproximadamente oito horas.
+
+* Recupera todos os PV.
+* Recupera todos os PP.
+* Remove condições comuns.
+* Restaura habilidades de uso limitado.
+
+## Pedras de Psynergy
+
+Uma Pedra de Psynergy restaura todos os PP de quem interagir com ela.
+
+Depois disso, fica inativa até o próximo amanhecer.
+
+---
+
+# 26. ITENS
+
+| Item           | Efeito                                                  |
+| -------------- | ------------------------------------------------------- |
+| Herb           | Recupera 2d6 + 2 PV                                     |
+| Nut            | Recupera 4d6 + 4 PV                                     |
+| Vial           | Recupera 6d6 + 6 PV                                     |
+| Potion         | Recupera 8d6 + 8 PV                                     |
+| Psy Crystal    | Recupera 8 PP                                           |
+| Antidote       | Remove Veneno                                           |
+| Elixir         | Remove Selo, Sono ou Ilusão                             |
+| Water of Life  | Revive com um quarto dos PV                             |
+| Sacred Feather | Aumenta a chance de evitar encontros durante uma viagem |
+| Smoke Bomb     | Permite tentativa imediata de fuga                      |
+
+---
+
+# 27. TALENTOS
+
+Um personagem recebe um Talento nos níveis 2, 5, 8, 11, 14, 17 e 20.
+
+## Mestre de Armas
+
+Aumente em 1 a margem de Unleash de um grupo de armas.
+
+## Guardião de Djinn
+
+Uma vez por combate, faça um Djinn em Recovery retornar imediatamente a Set.
+
+## Invocador
+
+Suas invocações causam +1d8 de dano. Um dos Djinn utilizados demora uma rodada adicional para se recuperar.
+
+## Canalizador
+
+Uma vez por rodada, reduza em 1 PP o custo de uma Psynergy.
+
+## Adepto Elemental
+
+Aumente em 1 seu Poder no elemento nativo.
+
+## Resistência Elemental
+
+Aumente em 1 sua Resistência em um elemento.
+
+## Combatente Arcano
+
+Depois de utilizar uma Psynergy de alvo único, receba +2 no próximo ataque físico realizado na mesma rodada.
+
+## Médico de Batalha
+
+Ao curar um aliado a 0 PV, conceda também PV temporários iguais ao seu Espírito.
+
+## Passo Rápido
+
+Seu deslocamento aumenta em 1,5 metro. Uma vez por combate, mova-se como reação.
+
+## Especialista de Campo
+
+Psynergies de exploração custam 1 PP a menos durante situações perigosas.
+
+## Alquimista
+
+Durante um descanso longo, fabrique dois itens consumíveis comuns.
+
+## Vínculo Profundo
+
+Escolha um Djinn. O bônus passivo dele permanece ativo mesmo quando estiver em Standby, mas não durante Recovery.
+
+---
+
+# 28. PROGRESSÃO
+
+| Nível | Benefício                                     |
+| ----- | --------------------------------------------- |
+| 1     | Elemento, Antecedente, Classe, primeiro Djinn |
+| 2     | Talento                                       |
+| 3     | Segundo Djinn                                 |
+| 4     | Psynergy Grau II, +1 Atributo                 |
+| 5     | Talento, terceiro Djinn, Proficiência +3      |
+| 7     | Quarto Djinn                                  |
+| 8     | Psynergy Grau III, Talento, +1 Atributo       |
+| 9     | Quinto Djinn, Proficiência +4                 |
+| 11    | Talento                                       |
+| 12    | Sexto Djinn, +1 Atributo                      |
+| 13    | Psynergy Grau IV, Proficiência +5             |
+| 14    | Talento                                       |
+| 15    | Sétimo Djinn                                  |
+| 16    | +1 Atributo                                   |
+| 17    | Talento, Proficiência +6                      |
+| 18    | Psynergy Grau V                               |
+| 20    | Talento, +1 Atributo, Psynergy Suprema        |
+
+---
+
+# 29. CLASSES ESPECIAIS
+
+Relíquias podem substituir temporariamente as regras normais de classe.
+
+## Carta Misteriosa
+
+Transforma o personagem em uma classe baseada em sorte, truques e condições aleatórias.
+
+## Chicote do Treinador
+
+Concede uma classe capaz de comandar monstros e fortalecer Djinn.
+
+## Tomo Arcano
+
+Concede uma classe necromântica com drenagem de vida, maldições e espíritos.
+
+## Classes de Psynergy
+
+Determinadas Psynergies podem ativar uma classe temporária.
+
+Exemplo:
+
+**Forma Bestial:** depois de utilizar uma Psynergy específica, o personagem assume a Classe Fera até o final da próxima rodada, recebendo bônus físicos, mas perdendo acesso a curas.
+
+Essas transformações incorporam a ideia de classes dependentes de Psynergy presente em *Dark Dawn*.
+
+---
+
+# 30. CONSTRUÇÃO DE INIMIGOS
+
+## Faixas de ameaça
+
+| Nível | DF/RM |    Ataque | PV padrão | Dano comum |
+| ----- | ----: | --------: | --------: | ---------: |
+| 1–4   | 12–14 |   +4 a +6 |     18–45 |    1d8 + 3 |
+| 5–8   | 14–16 |   +6 a +8 |     50–90 |    2d8 + 4 |
+| 9–12  | 16–18 |  +8 a +10 |    95–150 |    3d8 + 5 |
+| 13–16 | 18–20 | +10 a +12 |   155–230 |    4d8 + 6 |
+| 17–20 | 20–22 | +12 a +14 |   240–350 |    5d8 + 7 |
+
+## Tipos de inimigo
+
+### Lacaio
+
+* Metade dos PV.
+* Uma habilidade simples.
+* Não realiza testes contra morte.
+
+### Padrão
+
+Utiliza os valores normais da faixa.
+
+### Elite
+
+* Duas vezes os PV.
+* Uma reação especial.
+* Duas ações diferentes.
+
+### Chefe
+
+* Entre três e quatro vezes os PV de um inimigo padrão.
+* Duas ou três ações por rodada.
+* Uma reação especial.
+* Duas ou mais fases.
+* Resistências e vulnerabilidades claramente identificáveis.
+
+## Grupos grandes
+
+Os PV de chefe presumem quatro jogadores.
+
+Para cada jogador acima de quatro:
+
+* Aumente os PV do chefe em 20%.
+* A cada dois jogadores adicionais, conceda ao chefe uma ação especial por rodada.
+* Adicione objetivos secundários, partes destrutíveis ou criaturas auxiliares.
+
+Isso é mais interessante do que simplesmente aumentar o dano.
+
+---
+
+# 31. PROTEÇÃO CONTRA CONTROLE DE CHEFES
+
+Chefes não devem ser completamente anulados por Sono, Atordoamento ou efeitos semelhantes.
+
+Quando um chefe sofreria uma condição que o impediria de agir, ele recebe um marcador de **Desequilíbrio**.
+
+Com três marcadores:
+
+* Perde uma ação.
+* Perde sua reação.
+* Sofre –2 em DF e RM até o final da rodada.
+* Remove todos os marcadores.
+
+Assim, condições continuam úteis sem encerrar o combate imediatamente.
+
+---
+
+# 32. ENCONTROS COM DJINN
+
+Encontrar um Djinn não significa recebê-lo automaticamente.
+
+O encontro pode envolver:
+
+* Combate.
+* Perseguição.
+* Quebra-cabeça.
+* Negociação.
+* Ritual de vínculo.
+* Ajuda a uma criatura ou comunidade.
+
+## Ritual de vínculo
+
+O grupo precisa conseguir três sucessos antes de duas falhas.
+
+Testes possíveis:
+
+* Espírito para demonstrar afinidade.
+* Alquimia para compreender o Djinn.
+* Percepção para acompanhar seus movimentos.
+* Diplomacia para conquistar sua confiança.
+* Psynergy adequada para interagir com seu elemento.
+
+Depois de vinculado, o Djinn escolhe um membro do grupo, mas pode ser redistribuído posteriormente.
+
+---
+
+# 33. EXEMPLO DE CICLO DE DJINN
+
+Lyra possui Zephyr e Breeze em Set.
+
+Enquanto os dois estão Set:
+
+* Sua classe contém Jupiter.
+* Ela recebe os bônus passivos.
+* Seu Poder Jupiter aumenta em 2.
+* Seu Dado de Classe considera dois Djinn ativos.
+
+No primeiro turno, Lyra Liberta Zephyr.
+
+* O grupo recebe movimento e Agilidade.
+* Zephyr entra em Standby.
+* A classe de Lyra é recalculada imediatamente.
+
+No segundo turno, outro personagem utiliza Zephyr em uma invocação Jupiter.
+
+* Zephyr entra em Recovery.
+* O invocador recebe Poder Jupiter temporário.
+
+No final do próximo turno de Lyra:
+
+* Zephyr retorna automaticamente a Set.
+* Seus bônus passivos e sua contribuição de classe retornam.
+
+A decisão central é escolher entre:
+
+* Manter os Djinn Set e preservar a classe.
+* Libertá-los para obter efeitos táticos.
+* Sacrificar temporariamente suas capacidades para realizar invocações.
+
+---
+
+# 34. ESTRUTURA DE CAMPANHA
+
+Uma campanha funciona especialmente bem com cinco pilares.
+
+## Viagem
+
+O grupo atravessa continentes, mares, desertos e regiões isoladas.
+
+## Civilizações
+
+Cada região possui sua própria relação com a Alquimia e os Adeptos.
+
+## Djinn
+
+Espíritos funcionam como recompensas, personagens e fontes de progressão.
+
+## Ruínas e quebra-cabeças
+
+A Psynergy permite alterar o ambiente, não apenas causar dano.
+
+## Faróis ou Núcleos Elementais
+
+Grandes estruturas controlam o equilíbrio da Alquimia no mundo.
+
+Cada grande arco pode ser dedicado a um elemento:
+
+* Arco de Venus: montanhas, florestas e ruínas subterrâneas.
+* Arco de Mars: vulcões, forjas e impérios militares.
+* Arco de Jupiter: céus, tempestades e cidades perdidas.
+* Arco de Mercury: oceanos, geleiras e templos curativos.
+
+---
+
+# 35. PRINCÍPIO CENTRAL
+
+O personagem não possui uma classe fixa.
+
+Sua identidade mecânica é formada pela combinação de:
+
+* Elemento nativo.
+* Djinn atualmente Set.
+* Djinn escolhidos para Libertação.
+* Invocações preparadas.
+* Psynergies disponíveis.
+* Arma e seus Unleashes.
+* Necessidades imediatas do grupo.
+
+Um curandeiro pode se tornar um guerreiro.
+
+Um guerreiro pode se tornar um controlador.
+
+Um personagem veloz pode sacrificar sua Agilidade para preparar uma invocação.
+
+A força do grupo não está apenas em possuir muitos Djinn, mas em saber **quando mantê-los, quando libertá-los e quando sacrificá-los temporariamente por algo maior**.

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Manual digital do sistema Golden Sun: Herdeiros da Alquimia.">
+  <title>Golden Sun: Herdeiros da Alquimia</title>
+  <link rel="icon" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" id="home">
+      <span class="sunmark">✦</span>
+      <span><b>GOLDEN SUN</b><small>HERDEIROS DA ALQUIMIA</small></span>
+    </button>
+    <label class="search"><span>⌕</span><input id="search" placeholder="Buscar regras, Djinn, condições…"></label>
+    <button class="menu-btn" id="menu" aria-label="Abrir menu">☰</button>
+    <span class="version">SISTEMA v0.1</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-orb orb-a"></div><div class="hero-orb orb-b"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">UM RPG DE FANTASIA ELEMENTAL</p>
+        <h1>Desperte o poder<br><em>da Alquimia.</em></h1>
+        <p>Domine a Psynergy, forme vínculos com Djinn e transforme sua função em batalha. Um manual vivo para jogadores e mestres.</p>
+        <div class="hero-actions"><button class="primary" id="explore">Explorar as regras <span>→</span></button></div>
+      </div>
+      <div class="alchemy-wheel" aria-label="Os quatro elementos">
+        <div class="core">✦<small>ALQUIMIA</small></div>
+        <div class="wheel-node venus n0"><b>◆</b><span>Venus</span></div>
+        <div class="wheel-node mars n1"><b>✦</b><span>Mars</span></div>
+        <div class="wheel-node jupiter n2"><b>◈</b><span>Jupiter</span></div>
+        <div class="wheel-node mercury n3"><b>●</b><span>Mercury</span></div>
+      </div>
+      <div class="scroll-hint">ROLE PARA DESCOBRIR <span>↓</span></div>
+    </section>
+
+    <section class="elements">
+      <div class="section-heading">
+        <p>OS PILARES DO MUNDO</p>
+        <h2>Quatro forças. Infinitos caminhos.</h2>
+        <span>Seu elemento nativo é apenas o começo — os Djinn permitem que todo Adepto atravesse as fronteiras de sua própria natureza.</span>
+      </div>
+      <div class="element-grid">
+        <article class="element-card venus"><div class="element-icon">◆</div><div><small>TERRA • VIDA • GRAVIDADE</small><h3>Venus</h3><p>Resistência, proteção e força</p></div><span class="arrow">↗</span></article>
+        <article class="element-card mars"><div class="element-icon">✦</div><div><small>FOGO • CALOR • ENERGIA</small><h3>Mars</h3><p>Dano, agressividade e impacto</p></div><span class="arrow">↗</span></article>
+        <article class="element-card jupiter"><div class="element-icon">◈</div><div><small>VENTO • RAIO • MENTE</small><h3>Jupiter</h3><p>Velocidade, controle e percepção</p></div><span class="arrow">↗</span></article>
+        <article class="element-card mercury"><div class="element-icon">●</div><div><small>ÁGUA • GELO • PURIFICAÇÃO</small><h3>Mercury</h3><p>Cura, defesa mística e área</p></div><span class="arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="manual" id="manual">
+      <aside id="sidebar">
+        <div class="toc-title">GRIMÓRIO DE REGRAS <button id="close-menu">×</button></div>
+        <nav id="toc"></nav>
+        <div class="toc-foot"><span>✦</span><p><b id="chapter-count">35 capítulos</b><br>Manual completo • v0.1</p></div>
+      </aside>
+      <article class="chapter" id="chapter"><div class="loading">Abrindo o grimório…</div></article>
+    </section>
+  </main>
+
+  <footer><span class="sunmark">✦</span><p><b>GOLDEN SUN: HERDEIROS DA ALQUIMIA</b><br>Sistema de RPG de mesa • Versão 0.1</p><small>Manual feito para jogar, explorar e transformar.</small></footer>
+  <script src="./app.js"></script>
+</body>
+</html>
